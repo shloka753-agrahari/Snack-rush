@@ -1,4 +1,5 @@
 # Snack-rush
+# brand name - Yulipop 
 Yulipop Snack Rush — A voice-controlled cyberpunk Christmas arcade game built with pure HTML, CSS &amp; JS in just 3 files (zero libraries or external assets). Hum to walk, shout to leap across neon rooftops, grab Fizz Power cans, and conquer 5 levels on desktop or mobile.
 # Yulipop Snack Rush
 
@@ -8,7 +9,7 @@ Yulipop Snack Rush is a fast, mobile-friendly side-scrolling game inspired by th
 
 **Playable Link:** `https://shloka753-agrahari.github.io/Snack-rush/`  
 **Repository:** `https://github.com/shloka753-agrahari/Snack-rush.git`  
-**Presentation:** `<YOUR_PPT_LINK>`
+**Presentation:** `<https://docs.google.com/presentation/d/18z6xLSWtBcCKTxoDp_pU9eVyEyFtu367/edit?usp=drive_link&ouid=106870397643226369322&rtpof=true&sd=true>`
 
 ---
 
