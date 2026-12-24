@@ -19,7 +19,6 @@
 const canvas = document.getElementById('game');
 const ctx = canvas.getContext('2d');
 const $ = id => document.getElementById(id);
-
 const PHYSICS = {
   GRAVITY: 1500,
   LIVES: 3,
